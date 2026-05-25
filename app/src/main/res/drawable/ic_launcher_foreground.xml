@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Left Equalizer Bar -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M28,44 h6 v32 h-6 z" />
+    
+    <!-- Medium Left Bar -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M40,28 h6 v48 h-6 z" />
+        
+    <!-- Center Peak Bar -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M52,18 h6 v58 h-6 z" />
+
+    <!-- Medium Right Bar -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M64,34 h6 v42 h-6 z" />
+
+    <!-- Right Bar -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M76,46 h6 v30 h-6 z" />
+        
+    <!-- Beautiful Bottom Sleek Platform Anchor representing the sound bar -->
+    <path
+        android:fillColor="#D500F9"
+        android:pathData="M22,78 h64 v3 h-64 z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "SonicBose IQ",
+  "description": "Advanced 10-Band EQ, lossless format adapter, Bose acoustic tuner, and live interactive visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
